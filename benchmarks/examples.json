@@ -1,0 +1,54 @@
+{
+  "percentage-calculator": [
+    "12.5 and 64",
+    "8"
+  ],
+  "what-percent-is-it": [
+    "9 and 24",
+    "37.5%"
+  ],
+  "percentage-change": [
+    "120 and 90",
+    "-25%"
+  ],
+  "percentage-increase": [
+    "250 and 8",
+    "270"
+  ],
+  "percentage-decrease": [
+    "90 and 35",
+    "58.5"
+  ],
+  "reverse-an-increase": [
+    "132 and 10",
+    "120"
+  ],
+  "reverse-a-decrease": [
+    "63 and 30",
+    "90"
+  ],
+  "percentage-difference": [
+    "30 and 50",
+    "50%"
+  ],
+  "ratio-calculator": [
+    "7 to 3, scaled to start at 35",
+    "15"
+  ],
+  "fraction-calculator": [
+    "\u22122/5 + 3/10",
+    "-1 / 10"
+  ],
+  "print-size-and-crop": [
+    "3600 \u00d7 2400 px on 12 \u00d7 8 in",
+    "300 ppi"
+  ],
+  "compare-values": [
+    "40 baseline, last row 50",
+    "25%"
+  ],
+  "mean-and-median": [
+    "2, 4, 6 \u00b7 population standard deviation",
+    "1.63"
+  ]
+}
