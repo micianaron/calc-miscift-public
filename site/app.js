@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id),
   all = (q) => [...document.querySelectorAll(q)],
   val = (id) => $(id).value,
   num = (id) => Number(val(id)),
-  on = (id, f) => $(id).addEventListener("click", f),
-  put = (id, v) => ($(id).textContent = v);
+  on = (id, f) => $(id)?.addEventListener("click", f),
+  put = (id, v) => $(id) && ($(id).textContent = v);
 const clock = (s) =>
   Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
 function download(name, data, type = "text/plain;charset=utf-8") {
@@ -31,24 +31,8 @@ function notice(s) {
   document.body.append(t);
   setTimeout(() => t.remove(), 3200);
 }
-function tabs(cb = () => {}) {
-  all("[data-tab]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        all("[data-tab]").forEach((x) =>
-          x.setAttribute("aria-pressed", x === b),
-        );
-        all("[data-panel]").forEach(
-          (x) =>
-            (x.hidden = !x.dataset.panel.split(" ").includes(b.dataset.tab)),
-        );
-        cb(b.dataset.tab);
-      }),
-  );
-  all("[data-tab]")[0].click();
-}
 function read(id, fn) {
-  $(id).onchange = async () => {
+  if ($(id)) $(id).onchange = async () => {
     let f = $(id).files[0];
     if (!f) return;
     $(id).value = "";
@@ -61,6 +45,7 @@ function read(id, fn) {
     }
   };
 }
+const [task,variantId] = $("tool").dataset.route.split(":");
 let mode,
   photo,
   rows,
@@ -100,7 +85,7 @@ function result(v, s, h = "", bar = null) {
 }
 function table(data) {
   rows = data;
-  $("table").replaceChildren();
+  if(!$("table"))return; $("table").replaceChildren();
   data.forEach((r, i) => {
     const tr = $("table").insertRow();
     for (let v of r) {
@@ -111,7 +96,7 @@ function table(data) {
   });
 }
 function update() {
-  const i = $("method").selectedIndex,
+  const i = Number(variantId || 0),
     [aLabel, bLabel] =
       mode === "ratio" ? ["First quantity", "Second quantity"] : methods[i];
   put("la", aLabel);
@@ -119,8 +104,8 @@ function update() {
   put("heading", "Result");
   const list = ["average", "batch"].includes(mode);
   $("link").hidden = list || mode === "fraction";
-  $("crop").hidden = true;
-  for (const id of ["copy", "link", "csv"]) $(id).disabled = true;
+  if($("crop")) $("crop").hidden = true;
+  for (const id of ["copy", "link", "csv"]) if($(id)) $(id).disabled = true;
   table([]);
   try {
     if (mode === "percent") {
@@ -352,12 +337,13 @@ function update() {
         );
       }
     }
-    for (const id of ["copy", "link", "csv"]) $(id).disabled = false;
+    for (const id of ["copy", "link", "csv"]) if($(id)) $(id).disabled = false;
   } catch (e) {
     result("—", e.message);
   }
 }
 $("tool").oninput = update;
+if ($("photo")) {
 $("photo").onchange = async () => {
   let f = $("photo").files[0];
   if (!f) return;
@@ -375,6 +361,7 @@ for (let id of ["x", "y"])
     photo = null;
     $("photo").value = "";
   };
+}
 on("copy", () =>
   copy(
     $("steps").textContent +
@@ -397,28 +384,22 @@ on("link", () => {
       ? ["a", "b", "first"]
       : ["x", "y", "w", "h", "offset"])
     data.set(id, val(id));
-  if (mode === "percent") data.set("i", $("method").selectedIndex);
+  if (mode === "percent") data.set("i", Number(variantId || 0));
   copy(location.href.split("#")[0] + "#" + data);
 });
 on("reset", () => {
   all("#tool input,#tool textarea").forEach(
     (el) => (el.value = el.defaultValue),
   );
-  $("op").selectedIndex = $("method").selectedIndex = 0;
+  if($("op")) $("op").selectedIndex=0;
   photo = null;
   update();
 });
-tabs((t) => {
-  mode = t;
-  update();
-});
-if (["ratio", "aspect", "percent"].includes(params.get("mode"))) {
-  document.querySelector('[data-tab="' + params.get("mode") + '"]').click();
-  for (let id of ["a", "b", "first", "x", "y", "w", "h", "offset", "digits"])
-    if (params.has(id) && Number.isFinite(+params.get(id)))
-      $(id).value = params.get(id);
-  if (!val("digits")) $("digits").selectedIndex = 0;
-  if (/^[0-7]$/.test(params.get("i")))
-    $("method").selectedIndex = +params.get("i");
-  update();
+
+mode=task;
+if(params.get("mode")===task && (task!=="percent"||Number(params.get("i"))===Number(variantId))){
+ for(const id of ["a","b","first","x","y","w","h","offset","digits"])
+  if($(id)&&params.has(id)&&Number.isFinite(+params.get(id)))$(id).value=params.get(id);
+ if(!val("digits"))$("digits").selectedIndex=0;
 }
+update();

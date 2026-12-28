@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=>n,formatPages=[],misciftTools=[{"name": "Percentage calculator", "path": "percentage-calculator.html"}, {"name": "What percent is it", "path": "what-percent-is-it.html"}, {"name": "Percentage change", "path": "percentage-change.html"}, {"name": "Percentage increase", "path": "percentage-increase.html"}, {"name": "Percentage decrease", "path": "percentage-decrease.html"}, {"name": "Reverse an increase", "path": "reverse-an-increase.html"}, {"name": "Reverse a decrease", "path": "reverse-a-decrease.html"}, {"name": "Percentage difference", "path": "percentage-difference.html"}, {"name": "Ratio calculator", "path": "ratio-calculator.html"}, {"name": "Fraction calculator", "path": "fraction-calculator.html"}, {"name": "Print size and crop", "path": "print-size-and-crop.html"}, {"name": "Compare values", "path": "compare-values.html"}, {"name": "Mean and median", "path": "mean-and-median.html"}, {"name": "All tools", "path": "tools.html"}, {"name": "Comparisons", "path": "comparisons.html"}, {"name": "Media", "path": "media-library.html"}, {"name": "Docs", "path": "docs.html"}, {"name": "Guides", "path": "guides.html"}, {"name": "Benchmarks", "path": "benchmarks.html"}, {"name": "Countries and languages", "path": "countries.html"}, {"name": "About us", "path": "about.html"}, {"name": "Support", "path": "support.html"}, {"name": "Privacy policy", "path": "privacy.html"}, {"name": "Terms of service", "path": "terms.html"}, {"name": "License", "path": "license.html"}, {"name": "Contact", "path": "contact.html"}, {"name": "Status", "path": "status.html"}, {"name": "Principles", "path": "manifesto.html"}, {"name": "Donate", "path": "donate.html"}, {"name": "Donation terms", "path": "donation-terms.html"}, {"name": "Review guidelines", "path": "review-guidelines.html"}, {"name": "Security and compliance", "path": "security-and-compliance.html"}, {"name": "Legal", "path": "legal.html"}, {"name": "Knowledge base", "path": "info.html"}, {"name": "Percentages", "path": "percentages.html"}, {"name": "More calculators", "path": "more-calculators.html"}];
+document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=>window.wordFor?.(n)||n,formatPages=[],misciftTools=[{"name": "Percentage calculator", "path": "percentage-calculator.html"}, {"name": "What percent is it", "path": "what-percent-is-it.html"}, {"name": "Percentage change", "path": "percentage-change.html"}, {"name": "Percentage increase", "path": "percentage-increase.html"}, {"name": "Percentage decrease", "path": "percentage-decrease.html"}, {"name": "Reverse an increase", "path": "reverse-an-increase.html"}, {"name": "Reverse a decrease", "path": "reverse-a-decrease.html"}, {"name": "Percentage difference", "path": "percentage-difference.html"}, {"name": "Ratio calculator", "path": "ratio-calculator.html"}, {"name": "Fraction calculator", "path": "fraction-calculator.html"}, {"name": "Print size and crop", "path": "print-size-and-crop.html"}, {"name": "Compare values", "path": "compare-values.html"}, {"name": "Mean and median", "path": "mean-and-median.html"}, {"name": "All tools", "path": "tools.html"}, {"name": "Comparisons", "path": "comparisons.html"}, {"name": "Media", "path": "media-library.html"}, {"name": "Docs", "path": "docs.html"}, {"name": "Guides", "path": "guides.html"}, {"name": "Benchmarks", "path": "benchmarks.html"}, {"name": "Countries and languages", "path": "countries.html"}, {"name": "About us", "path": "about.html"}, {"name": "Support", "path": "support.html"}, {"name": "Privacy policy", "path": "privacy.html"}, {"name": "Terms of service", "path": "terms.html"}, {"name": "License", "path": "license.html"}, {"name": "Contact", "path": "contact.html"}, {"name": "Status", "path": "status.html"}, {"name": "Principles", "path": "manifesto.html"}, {"name": "Donate", "path": "donate.html"}, {"name": "Donation terms", "path": "donation-terms.html"}, {"name": "Review guidelines", "path": "review-guidelines.html"}, {"name": "Security and compliance", "path": "security-and-compliance.html"}, {"name": "Legal", "path": "legal.html"}, {"name": "Knowledge base", "path": "info.html"}, {"name": "Percentages", "path": "percentages.html"}, {"name": "More calculators", "path": "more-calculators.html"}];
     const search = document.getElementById('search-container');
     const trigger = document.getElementById('search-toggle');
     const field = document.getElementById('hero-search');
@@ -21,11 +21,11 @@ document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=
         const query = compact(field.value);
         matches.replaceChildren();
         if (!query) return;
- const tools=misciftTools.filter(t=>compact(t.name).includes(query));
+ const tools=misciftTools.filter(t=>[t.name,localized(t.name)].some(n=>compact(n).includes(query)));
          for (const tool of tools) {
             const link = document.createElement('a');
             link.href = basePath + tool.path;
-            link.textContent = tool.name;
+            link.textContent = localized(tool.name);
             const row = document.createElement('li');
             row.append(link);
             matches.append(row);
@@ -168,7 +168,6 @@ const themeBtn=document.querySelector('.theme-toggle')
 function applyTheme(t){document.documentElement.dataset.theme=t;themeBtn.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode')}
 applyTheme(document.documentElement.dataset.theme)
 themeBtn.onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';applyTheme(t);try{localStorage.setItem('miscift.theme',t)}catch{}}
-document.querySelector('#language').onchange=e=>location.href=e.target.value
 const directory=document.querySelector('#toolSearch')
 if(directory){
  const filter=document.querySelector('#category-select')
@@ -188,5 +187,3 @@ if(directory){
  for(const button of document.querySelectorAll('[data-filter]'))button.onclick=()=>{filter.value=button.dataset.filter;refresh()}
  filter.onchange=directory.oninput=refresh;document.querySelector('#clear-tools').onclick=()=>{directory.value='';filter.value='all';refresh();directory.focus()};refresh()
 }
-const toolJump=document.querySelector('#jump')
-if(toolJump)toolJump.onchange=()=>location.href=toolJump.value

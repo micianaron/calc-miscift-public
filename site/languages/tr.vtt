@@ -1,0 +1,10 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+İndirim öncesi fiyat aracını açın. İlk alan kalan tutarı gösterir.
+
+00:00:07.000 --> 00:00:14.000
+İndirimli fiyata 48 yazın.
+
+00:00:14.000 --> 00:00:21.000
+İndirimi %20 olarak ayarlayın. 48’i 0,8’e bölünce 60 çıkar.
