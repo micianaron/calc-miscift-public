@@ -1,0 +1,51 @@
+# Miscift Calculate
+
+Calculate percentages, simplify ratios and check the steps behind each result.
+
+A percentage is only useful when the starting quantity is clear. Calculate puts the operation beside the result and shows the actual numbers used. You can compare two measurements, trace an unexpected answer back to its denominator or see which edge a print will lose.
+
+The page calculates locally. Share numbers puts selected inputs in a link. Anyone with the link can read them. Your photo is never embedded in the link.
+
+Built by Mic Ian Aron.
+
+- [Percentages tools](https://calc.miscift.com/percentages)
+- [More calculators tools](https://calc.miscift.com/more-calculators)
+- [Percentage calculator](https://calc.miscift.com/percentage-calculator)
+- [What percent is it](https://calc.miscift.com/what-percent-is-it)
+- [Percentage change](https://calc.miscift.com/percentage-change)
+- [Percentage increase](https://calc.miscift.com/percentage-increase)
+- [Percentage decrease](https://calc.miscift.com/percentage-decrease)
+- [Reverse an increase](https://calc.miscift.com/reverse-an-increase)
+- [Reverse a decrease](https://calc.miscift.com/reverse-a-decrease)
+- [Percentage difference](https://calc.miscift.com/percentage-difference)
+- [Ratio calculator](https://calc.miscift.com/ratio-calculator)
+- [Fraction calculator](https://calc.miscift.com/fraction-calculator)
+- [Print size and crop](https://calc.miscift.com/print-size-and-crop)
+- [Compare values](https://calc.miscift.com/compare-values)
+- [Mean and median](https://calc.miscift.com/mean-and-median)
+- [All tools](https://calc.miscift.com/tools)
+- [Todas las herramientas](https://calc.miscift.com/tools-es)
+- [Tous les outils](https://calc.miscift.com/tools-fr)
+- [Todas as ferramentas](https://calc.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://calc.miscift.com/tools-de)
+- [About Miscift Calculate](https://calc.miscift.com/about)
+- [Miscift Calculate documentation](https://calc.miscift.com/docs)
+- [Miscift Calculate guides](https://calc.miscift.com/guides)
+- [Miscift Calculate knowledge base](https://calc.miscift.com/info)
+- [Privacy policy](https://calc.miscift.com/privacy)
+- [Terms of service](https://calc.miscift.com/terms)
+- [License and attribution](https://calc.miscift.com/license)
+- [Contact Miscift Calculate](https://calc.miscift.com/contact)
+- [Project status](https://calc.miscift.com/status)
+- [Help and support](https://calc.miscift.com/support)
+- [Security and compliance](https://calc.miscift.com/security-and-compliance)
+- [Legal information](https://calc.miscift.com/legal)
+- [Project principles](https://calc.miscift.com/manifesto)
+- [Review guidelines](https://calc.miscift.com/review-guidelines)
+- [Support Miscift Calculate](https://calc.miscift.com/donate)
+- [Donation terms](https://calc.miscift.com/donation-terms)
+- [Relative change and absolute quantities](https://calc.miscift.com/comparisons)
+- [Miscift Calculate benchmarks](https://calc.miscift.com/benchmarks)
+- [Countries and languages](https://calc.miscift.com/countries)
+- [Reverse a percentage decrease](https://calc.miscift.com/video-reverse-a-percentage-decrease)
+- [Miscift Calculate media library](https://calc.miscift.com/media-library)

@@ -1,0 +1,75 @@
+# Miscift Calculate
+
+Calculate percentages, simplify ratios and check the steps behind each result.
+
+A percentage is only useful when the starting quantity is clear. Calculate puts the operation beside the result and shows the actual numbers used. You can compare two measurements, trace an unexpected answer back to its denominator or see which edge a print will lose.
+
+The page calculates locally. Share numbers puts selected inputs in a link. Anyone with the link can read them. Your photo is never embedded in the link.
+
+Built by Mic Ian Aron.
+
+- [Percentages tools](https://calc.miscift.com/percentages)
+- [More calculators tools](https://calc.miscift.com/more-calculators)
+- [Percentage calculator](https://calc.miscift.com/percentage-calculator)
+- [What percent is it](https://calc.miscift.com/what-percent-is-it)
+- [Percentage change](https://calc.miscift.com/percentage-change)
+- [Percentage increase](https://calc.miscift.com/percentage-increase)
+- [Percentage decrease](https://calc.miscift.com/percentage-decrease)
+- [Reverse an increase](https://calc.miscift.com/reverse-an-increase)
+- [Reverse a decrease](https://calc.miscift.com/reverse-a-decrease)
+- [Percentage difference](https://calc.miscift.com/percentage-difference)
+- [Ratio calculator](https://calc.miscift.com/ratio-calculator)
+- [Fraction calculator](https://calc.miscift.com/fraction-calculator)
+- [Print size and crop](https://calc.miscift.com/print-size-and-crop)
+- [Compare values](https://calc.miscift.com/compare-values)
+- [Mean and median](https://calc.miscift.com/mean-and-median)
+- [All tools](https://calc.miscift.com/tools)
+- [Todas las herramientas](https://calc.miscift.com/tools-es)
+- [Tous les outils](https://calc.miscift.com/tools-fr)
+- [Todas as ferramentas](https://calc.miscift.com/tools-pt)
+- [Alle Werkzeuge](https://calc.miscift.com/tools-de)
+- [About Miscift Calculate](https://calc.miscift.com/about)
+- [Miscift Calculate documentation](https://calc.miscift.com/docs)
+- [Miscift Calculate guides](https://calc.miscift.com/guides)
+- [Miscift Calculate knowledge base](https://calc.miscift.com/info)
+- [Privacy policy](https://calc.miscift.com/privacy)
+- [Terms of service](https://calc.miscift.com/terms)
+- [License and attribution](https://calc.miscift.com/license)
+- [Contact Miscift Calculate](https://calc.miscift.com/contact)
+- [Project status](https://calc.miscift.com/status)
+- [Help and support](https://calc.miscift.com/support)
+- [Security and compliance](https://calc.miscift.com/security-and-compliance)
+- [Legal information](https://calc.miscift.com/legal)
+- [Project principles](https://calc.miscift.com/manifesto)
+- [Review guidelines](https://calc.miscift.com/review-guidelines)
+- [Support Miscift Calculate](https://calc.miscift.com/donate)
+- [Donation terms](https://calc.miscift.com/donation-terms)
+- [Relative change and absolute quantities](https://calc.miscift.com/comparisons)
+- [Miscift Calculate benchmarks](https://calc.miscift.com/benchmarks)
+- [Countries and languages](https://calc.miscift.com/countries)
+- [Reverse a percentage decrease](https://calc.miscift.com/video-reverse-a-percentage-decrease)
+- [Miscift Calculate media library](https://calc.miscift.com/media-library)
+
+## Miscift Calculate knowledge base
+
+Project and scope A percentage is only useful when the starting quantity is clear. Calculate puts the operation beside the result and shows the actual numbers used. You can compare two measurements, trace an unexpected answer back to its denominator or see which edge a print will lose. The fraction calculator uses JavaScript BigInt for exact integer reduction. Percentage, ratio, list and print calculations use floating point. The crop preview uses browser image decoding and a local drawing surface. Storage and exports The page calculates locally. Share numbers puts selected inputs in a link. Anyone with the link can read them. Your photo is never embedded in the link. Numbers copied into a link are visible in its fragment and can appear in browser history, shared messages or screenshots. Copy result instead if you only want the working. Clear any exported tables from a shared computer. Percentage calculator A rate above 100 is valid when the requested quantity exceeds the base. The result is expressed in the same units as the base. What percent is it The whole must be nonzero. If the quantities have different units, make them comparable first. Percentage change This calculator requires a positive start. For a start of zero, report the absolute change instead. Percentage increase Successive changes multiply. Two increases of 10% give a total increase of 21%. Percentage decrease A decrease must lie between 0% and 100%. The result is the remaining amount, with the size of the change shown separately. Reverse an increase Subtracting 20% from the final number would give 96. That uses the wrong base for reversing the change. Reverse a decrease A complete reduction leaves no information about the original size. The calculator rejects a 100% reduction for this operation. Percentage difference Two zeros have a zero midpoint and the calculation is undefined. Use change for a sequence with a clear starting point. Ratio calculator Whole numbers reduce to a simple ratio. A zero first quantity cannot anchor a scale factor. Fraction calculator A denominator cannot equal zero. Division also requires a nonzero second numerator. Print size and crop The shaded area lies outside the print. The preview does not modify the image or account for printer bleed. Compare values Separate entries with commas or spaces. Use a decimal point and omit thousands separators. A nonpositive baseline disables relative change. Mean and median Population deviation uses every supplied observation. It is different from a sample estimate with a denominator of n minus one. Machine-readable references Use the site index , complete reference or XML sitemap . Countries and languages describes the translation coverage.
+
+## Miscift Calculate documentation
+
+First steps Enter the rate first and the starting amount second. The shaded bar shows the share when it lies between zero and one hundred. Open Percentage calculator Tool reference Percentage calculator — Enter the rate first and the starting amount second. The shaded bar shows the share when it lies between zero and one hundred. What percent is it — Enter the part and the whole. Divide the first quantity by the second and multiply by 100. Percentage change — Use the earlier number as the starting value. A positive result means the ending value is larger. Percentage increase — Enter the original amount and the increase rate. Multiply by one plus the rate expressed as a decimal. Percentage decrease — Enter the amount before the reduction and the rate to subtract. The multiplier is one minus the rate divided by 100. Reverse an increase — Use the amount after the increase. Divide by one plus the growth rate expressed as a decimal. Reverse a decrease — Enter the remaining amount and the percentage lost. Divide by the retained fraction. Percentage difference — Compare two nonnegative measurements without choosing either as the starting value. Divide the absolute gap by their mean. Ratio calculator — Set the original pair and a new first quantity. The matching second quantity keeps the proportions constant. Fraction calculator — Enter two fractions and choose an operation. The reduced answer uses whole-number arithmetic. Print size and crop — Load a local photograph or enter pixel dimensions. Set the intended width and height in inches and move the crop slider. Compare values — Enter one reference number and a list of alternatives. Read absolute and relative changes in the same row. Mean and median — Enter a list of observations to calculate the mean, median, sum, range and population standard deviation. Implementation The fraction calculator uses JavaScript BigInt for exact integer reduction. Percentage, ratio, list and print calculations use floating point. The crop preview uses browser image decoding and a local drawing surface. Browser requirements Use a recent browser with JavaScript enabled. Local files are loaded only when selected. Clipboard actions may require permission. No account, API key or developer token is required. There is no hosted processing API. Reproduce a known result Start with 15 percent of 240. The result should be 36. Switch to percentage change and enter 80 followed by 100. The expected result is 25 percent. Reversing those values gives a decrease of 20 percent. If the result differs An empty field is different from zero. Check for a zero divisor or a missing decimal point. A comma separates entries in a list. If a tiny result appears as zero, increase the displayed precision.
+
+## Countries and languages
+
+Language coverage The directory is available in English, Spanish, French, Portuguese and German. Tool controls, guides, policies and support are written in English. The menu changes the directory language only. Choose a directory English Español Français Português Deutsch Examples by region English can serve readers in Canada, India, Kenya, the United Kingdom and the United States. Spanish is available for readers in Spain, Mexico and Argentina, French for France, Canada and Senegal, Portuguese for Brazil and Portugal, and German for Austria, Germany and Switzerland. These are language examples, not country-specific endorsements or a guarantee of availability. Device differences Use consistent units and verify the starting value before interpreting a result. The calculators are designed for everyday arithmetic and classroom work. High precision tasks require an appropriate independent calculation.
+
+## Miscift Calculate guides
+
+Work backwards from a sale price A book marked down 20% now costs 48. The new price represents 80% of the original. Divide 48 by 0.8 to recover 60. Adding 20% to the smaller amount gives 57.60 because the base changed. A 100% reduction leaves no way to recover the starting amount from the final price alone. Change or difference? Going from 80 to 100 gives a 25% increase. Reversing the order gives a 20% decrease. If neither value is the starting point, use percentage difference. The gap of 20 divided by the midpoint of 90 gives about 22.22% either way. This tool uses nonnegative values for that comparison. Scale a recipe For three cups of flour and two cups of water, the ratio is 3 to 2. To use five cups of flour, multiply both amounts by 5/3. The new water quantity is 10/3 cups. Keep the fraction while you work and round at the last step. Only whole-number inputs are reduced to a simplest integer ratio. Add two fractions For 2/3 plus 1/4, use 12 as a common denominator. That gives 8/12 plus 3/12, or 11/12. The calculator reduces the exact fraction before displaying a decimal approximation. A zero denominator is undefined. Dividing by a fraction with a zero numerator is undefined too. Plan a borderless print A 3000 by 2000 photo has a landscape ratio of 3 to 2. An 8 by 10 portrait print keeps 1600 by 2000 pixels at 200 pixels per inch. Drag the crop position to keep a face inside the highlighted region. This preview leaves the original untouched. A printer may also trim the edges. Compare a list without hiding outliers For 2, 3, 4 and 31, the mean is 10. The median is 3.5, halfway between the middle values. The statistics tab uses the entire list as the population for standard deviation. Enter decimals with a point and leave thousands separators out, since commas start a new value. What gets rounded? The selector changes displayed answers and the exported table. Calculations use browser floating-point numbers before rounding. Very small results may display as zero. Use more decimal places to inspect them. A zero starting value has no defined relative change, so the comparison table leaves that percentage undefined. Go further Compare methods See the tools Knowledge base
+
+## Privacy policy
+
+Inside the tool The page calculates locally. Share numbers puts selected inputs in a link. Anyone with the link can read them. Your photo is never embedded in the link. The fraction calculator uses JavaScript BigInt for exact integer reduction. Percentage, ratio, list and print calculations use floating point. The crop preview uses browser image decoding and a local drawing surface. On this device Numbers copied into a link are visible in its fragment and can appear in browser history, shared messages or screenshots. Copy result instead if you only want the working. Clear any exported tables from a shared computer. The colour theme is stored locally under miscift.theme. Clear site data in your browser settings to remove this choice. Browser extensions and system clipboard services may have their own access to what you enter. Requests to the website Opening a page requests HTML, scripts, fonts and images from the site host. Ordinary request information can include your IP address, browser, requested path and time. These pages include no advertising scripts or analytics trackers. The tool code does not post your entries to a processing server. When you leave the site Opening GitHub, X, a donation link or your mail application involves a separate service. Its own privacy rules apply. Sending an email shares the address and contents you provide. Use a fictional example for support. Questions For a question about an email or other information you sent directly, write to micianaron@gmail.com . Do not include private documents or passwords.
+
+## License and attribution
+
+Application source The source package for Miscift Calculate uses the GNU General Public License, version 3. The interface adapts Miscift’s shared navigation, styles, custom icon masks and background texture. Product-specific tools and examples live in this project’s own source tree. See the public repository for version history. GNU GPL version 3 Read the complete license . The bundled text includes the conditions for distributing copies, providing corresponding source and publishing changes. See sections 15 and 16 for the warranty and liability notices. Libraries and typefaces The fraction calculator uses JavaScript BigInt for exact integer reduction. Percentage, ratio, list and print calculations use floating point. The crop preview uses browser image decoding and a local drawing surface. Overpass and Lato are distributed with their font licenses. Font Awesome Free icons are used with adjusted sizes and colours. Component credits . Bundled notices GPL-3.0.txt Lato-LICENSE.txt fa-license.txt overpass-license.txt fontawesome-free-LICENSE.txt Brand and user material The code license does not grant an endorsement or the right to present a modified site as the official Miscift service. Review the rights for the project name, illustrations and material you import separately.
