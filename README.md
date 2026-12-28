@@ -12,6 +12,6 @@ Percentage change, reverse percentages and ratio calculations.
 
 Check worked examples against exact fractions, including zero denominators and rounding. We will publish the test data and limitations alongside results.
 
-[Miscift](https://miscift.com/) · [Release archive](https://github.com/micianaron/miscift-releases) · [Suggest a use case](https://github.com/micianaron/calc-miscift-public/issues/new)
+[Miscift](https://miscift.com/) · [Project releases](https://github.com/micianaron/calc-miscift-public/releases) · [Miscift releases](https://miscift.com/#releases) · [Suggest a use case](https://github.com/micianaron/calc-miscift-public/issues/new)
 
 Please use invented examples in public issues. Keep personal information and private files out of reports.
