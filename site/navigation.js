@@ -17,11 +17,12 @@ document.addEventListener('DOMContentLoaded',()=>{const basePath='',localized=n=
     }
     trigger.onclick = () => showSearch(search.hidden);
     field.oninput = () => {
+        const taskLookup={"percentage-calculator.html":["find 15 percent of 240","percent of a number","portion of a total","calculate a 10 percent share","percentage calculator","proportions"],"what-percent-is-it.html":["work out what percent 18 is of 24","part to percentage","quiz score","express completed tasks as a percentage","percentage of total","completion rate"],"percentage-change.html":["measure the change from 80 to 96","percent change","growth rate","measure a drop from 50 to 40","percentage decline","rate of decrease"],"percentage-increase.html":["add 12 percent to a price","increase calculator","price markup"],"percentage-decrease.html":["take 25 percent off a jacket","discount calculator","sale price"],"reverse-an-increase.html":["find the base price before a markup","reverse percentage increase","original amount"],"reverse-a-decrease.html":["recover a price before a 20 percent sale","reverse discount","list price"],"percentage-difference.html":["compare two measurements with no baseline","percent difference","relative gap"],"ratio-calculator.html":["simplify a 1920 by 1080 ratio","aspect ratio","screen proportions","reduce 12 to 18 to lowest terms","ratio simplifier","equivalent ratios"],"fraction-calculator.html":["add one half and one third","fraction addition","common denominator","multiply two recipe fractions","fraction multiplication","recipe scaling"],"print-size-and-crop.html":["check a photo crop for a 4 by 6 print","print size calculator","image dimensions","estimate which edges of a photo will be cut","crop preview","paper proportions"],"compare-values.html":["compare two numeric values side by side","number comparison","value gap"],"mean-and-median.html":["find the middle of five scores","median calculator","ordered data","check how an outlier changes an average","mean vs median","central tendency"]};
         const compact = text => text.normalize('NFD').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
-        const query = compact(field.value);
+        const query = compact(field.value.trim().replace(/^(?:how do i|which browser tool can i use to)\s+/i,''));
         matches.replaceChildren();
         if (!query) return;
- const tools=misciftTools.filter(t=>[t.name,localized(t.name)].some(n=>compact(n).includes(query)));
+ const tools=misciftTools.filter(t=>[t.name,localized(t.name),...(taskLookup[t.path]||[])].some(n=>compact(n).includes(query)));
          for (const tool of tools) {
             const link = document.createElement('a');
             link.href = basePath + tool.path;
